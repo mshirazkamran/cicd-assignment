@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CI/CD Assignment</title>
+</head>
+<body>
+    <h1>Cloud Computing Lab Assignment 3</h1>
+    <h2>Name: M. Shiraz Kamran</h2>
+    <h2>Roll Number: FA23-BSE-077</h2>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+
+    <br>
+    <input type="text" id="userInput" placeholder="Enter text">
+    <button onclick="submitText()">Submit</button>
+    <p id="output"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText = "Hello! CI/CD Pipeline is working.";
+        }
+        function submitText() {
+            document.getElementById("output").innerText = document.getElementById("userInput").value;
+        }
+    </script>
+</body>
+</html>
