@@ -1,0 +1,134 @@
+[
+  {
+    "test_id": "TC-REG-01",
+    "title": "Login reaches the inventory page",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "URL",
+        "expected": "'https://www.saucedemo.com/inventory.html'",
+        "actual": "'https://www.saucedemo.com/inventory.html'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-01_PASS.png",
+    "duration": 1.72,
+    "expected": "'https://www.saucedemo.com/inventory.html'",
+    "actual": "'https://www.saucedemo.com/inventory.html'"
+  },
+  {
+    "test_id": "TC-REG-02",
+    "title": "Product catalogue shows 6 distinct product images",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "product count",
+        "expected": "6",
+        "actual": "6",
+        "ok": true
+      },
+      {
+        "description": "distinct images",
+        "expected": "6",
+        "actual": "6",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-02_PASS.png",
+    "duration": 1.71,
+    "expected": "6 | 6",
+    "actual": "6 | 6"
+  },
+  {
+    "test_id": "TC-REG-03",
+    "title": "Sort by price low to high",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "ascending prices",
+        "expected": "[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]",
+        "actual": "[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-03_PASS.png",
+    "duration": 1.81,
+    "expected": "[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]",
+    "actual": "[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]"
+  },
+  {
+    "test_id": "TC-REG-04",
+    "title": "Add 3 products to cart updates badge and cart",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "badge",
+        "expected": "3",
+        "actual": "3",
+        "ok": true
+      },
+      {
+        "description": "items in cart",
+        "expected": "3",
+        "actual": "3",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-04_PASS.png",
+    "duration": 1.89,
+    "expected": "3 | 3",
+    "actual": "3 | 3"
+  },
+  {
+    "test_id": "TC-REG-05",
+    "title": "Remove a product from the inventory page",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "badge after removing one",
+        "expected": "1",
+        "actual": "1",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-05_PASS.png",
+    "duration": 1.86,
+    "expected": "1",
+    "actual": "1"
+  },
+  {
+    "test_id": "TC-REG-06",
+    "title": "Checkout form accepts valid data and reaches overview",
+    "category": "Regression",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "overview reached",
+        "expected": "'Checkout: Overview'",
+        "actual": "'Checkout: Overview'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/regression_baseline_rerun/TC-REG-06_PASS.png",
+    "duration": 2.66,
+    "expected": "'Checkout: Overview'",
+    "actual": "'Checkout: Overview'"
+  }
+]

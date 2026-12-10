@@ -1,0 +1,5 @@
+test_id,category,title,browser,expected,actual,status,message,screenshot,seconds
+TC-FH-01,Failure Handling (demo),Intentional wrong expectation -> FAIL + screenshot,chrome,'Swag Labz','Swag Labs',FAIL,[page title (deliberately wrong expected value)] expected 'Swag Labz' but got 'Swag Labs'.,screenshots/failure_demo/TC-FH-01_FAIL.png,1.47
+TC-FH-02,Failure Handling (demo),Missing element -> exception handled -> FAIL + screenshot,chrome,,,FAIL,Timed out waiting for element/condition.,screenshots/failure_demo/TC-FH-02_FAIL.png,4.63
+TC-FH-03,Failure Handling (demo),Prerequisite fails (locked-out user) -> BLOCKED,chrome,,,BLOCKED,Prerequisite failed: login as locked_out_user.,screenshots/failure_demo/TC-FH-03_BLOCKED.png,1.68
+TC-FH-04,Failure Handling (demo),Healthy control test -> PASS,chrome,'Swag Labs','Swag Labs',PASS,,screenshots/failure_demo/TC-FH-04_PASS.png,1.44

@@ -1,0 +1,12 @@
+[FAIL   ] TC-FH-01   Intentional wrong expectation -> FAIL + screenshot  (1.47s, chrome)
+          -> [page title (deliberately wrong expected value)] expected 'Swag Labz' but got 'Swag Labs'.
+          -> screenshot: screenshots/failure_demo/TC-FH-01_FAIL.png
+[FAIL   ] TC-FH-02   Missing element -> exception handled -> FAIL + screenshot  (4.63s, chrome)
+          -> Timed out waiting for element/condition.
+          -> screenshot: screenshots/failure_demo/TC-FH-02_FAIL.png
+[BLOCKED] TC-FH-03   Prerequisite fails (locked-out user) -> BLOCKED  (1.68s, chrome)
+          -> Prerequisite failed: login as locked_out_user.
+          -> screenshot: screenshots/failure_demo/TC-FH-03_BLOCKED.png
+[PASS   ] TC-FH-04   Healthy control test -> PASS  (1.44s, chrome)
+
+==== failure_demo SUMMARY: total=4 PASS=1 FAIL=2 BLOCKED=1 (2026-12-09 19:17:46) ====

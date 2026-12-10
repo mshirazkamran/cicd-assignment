@@ -1,0 +1,43 @@
+[PASS   ] TC-REG-01  Login reaches the inventory page  (1.65s, chrome)
+[PASS   ] TC-REG-02  Product catalogue shows 6 distinct product images  (1.72s, chrome)
+[PASS   ] TC-REG-03  Sort by price low to high  (1.83s, chrome)
+[PASS   ] TC-REG-04  Add 3 products to cart updates badge and cart  (2.44s, chrome)
+[PASS   ] TC-REG-05  Remove a product from the inventory page  (1.86s, chrome)
+[PASS   ] TC-REG-06  Checkout form accepts valid data and reaches overview  (2.15s, chrome)
+
+==== regression_baseline SUMMARY: total=6 PASS=6 FAIL=0 BLOCKED=0 (2026-12-09 19:17:58) ====
+[PASS   ] TC-REG-01  Login reaches the inventory page  (1.72s, chrome)
+[PASS   ] TC-REG-02  Product catalogue shows 6 distinct product images  (1.71s, chrome)
+[PASS   ] TC-REG-03  Sort by price low to high  (1.81s, chrome)
+[PASS   ] TC-REG-04  Add 3 products to cart updates badge and cart  (1.89s, chrome)
+[PASS   ] TC-REG-05  Remove a product from the inventory page  (1.86s, chrome)
+[PASS   ] TC-REG-06  Checkout form accepts valid data and reaches overview  (2.66s, chrome)
+
+==== regression_baseline_rerun SUMMARY: total=6 PASS=6 FAIL=0 BLOCKED=0 (2026-12-09 19:18:10) ====
+[PASS   ] TC-REG-01  Login reaches the inventory page  (1.68s, chrome)
+[FAIL   ] TC-REG-02  Product catalogue shows 6 distinct product images  (1.77s, chrome)
+          -> [distinct images] expected 6 but got 1.
+          -> screenshot: screenshots/regression_modified/TC-REG-02_FAIL.png
+[FAIL   ] TC-REG-03  Sort by price low to high  (1.81s, chrome)
+          -> [ascending prices] expected [7.99, 9.99, 15.99, 15.99, 29.99, 49.99] but got [29.99, 9.99, 15.99, 49.99, 7.99, 15.99].
+          -> screenshot: screenshots/regression_modified/TC-REG-03_FAIL.png
+[FAIL   ] TC-REG-04  Add 3 products to cart updates badge and cart  (1.9s, chrome)
+          -> [badge] expected 3 but got 2. [items in cart] expected 3 but got 2.
+          -> screenshot: screenshots/regression_modified/TC-REG-04_FAIL.png
+[FAIL   ] TC-REG-05  Remove a product from the inventory page  (1.83s, chrome)
+          -> [badge after removing one] expected 1 but got 2.
+          -> screenshot: screenshots/regression_modified/TC-REG-05_FAIL.png
+[FAIL   ] TC-REG-06  Checkout form accepts valid data and reaches overview  (14.13s, chrome)
+          -> Timed out waiting for element/condition.
+          -> screenshot: screenshots/regression_modified/TC-REG-06_FAIL.png
+
+==== regression_modified SUMMARY: total=6 PASS=1 FAIL=5 BLOCKED=0 (2026-12-09 19:18:33) ====
+
+=== REGRESSION COMPARISON (baseline vs modified build) ===
+ID         Baseline  Re-run    Modified  Verdict
+TC-REG-01  PASS      PASS      PASS      OK
+TC-REG-02  PASS      PASS      FAIL      REGRESSION (was PASS, now FAIL)
+TC-REG-03  PASS      PASS      FAIL      REGRESSION (was PASS, now FAIL)
+TC-REG-04  PASS      PASS      FAIL      REGRESSION (was PASS, now FAIL)
+TC-REG-05  PASS      PASS      FAIL      REGRESSION (was PASS, now FAIL)
+TC-REG-06  PASS      PASS      FAIL      REGRESSION (was PASS, now FAIL)

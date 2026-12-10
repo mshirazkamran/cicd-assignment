@@ -1,0 +1,7 @@
+test_id,category,title,browser,expected,actual,status,message,screenshot,seconds
+TC-REG-01,Regression,Login reaches the inventory page,chrome,'https://www.saucedemo.com/inventory.html','https://www.saucedemo.com/inventory.html',PASS,,screenshots/regression_baseline_rerun/TC-REG-01_PASS.png,1.72
+TC-REG-02,Regression,Product catalogue shows 6 distinct product images,chrome,6 | 6,6 | 6,PASS,,screenshots/regression_baseline_rerun/TC-REG-02_PASS.png,1.71
+TC-REG-03,Regression,Sort by price low to high,chrome,"[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]","[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]",PASS,,screenshots/regression_baseline_rerun/TC-REG-03_PASS.png,1.81
+TC-REG-04,Regression,Add 3 products to cart updates badge and cart,chrome,3 | 3,3 | 3,PASS,,screenshots/regression_baseline_rerun/TC-REG-04_PASS.png,1.89
+TC-REG-05,Regression,Remove a product from the inventory page,chrome,1,1,PASS,,screenshots/regression_baseline_rerun/TC-REG-05_PASS.png,1.86
+TC-REG-06,Regression,Checkout form accepts valid data and reaches overview,chrome,'Checkout: Overview','Checkout: Overview',PASS,,screenshots/regression_baseline_rerun/TC-REG-06_PASS.png,2.66

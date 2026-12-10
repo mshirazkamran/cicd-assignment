@@ -1,0 +1,68 @@
+[
+  {
+    "test_id": "TC-FH-01",
+    "title": "Intentional wrong expectation -> FAIL + screenshot",
+    "category": "Failure Handling (demo)",
+    "browser": "chrome",
+    "status": "FAIL",
+    "checks": [
+      {
+        "description": "page title (deliberately wrong expected value)",
+        "expected": "'Swag Labz'",
+        "actual": "'Swag Labs'",
+        "ok": false
+      }
+    ],
+    "message": "[page title (deliberately wrong expected value)] expected 'Swag Labz' but got 'Swag Labs'. ",
+    "screenshot": "screenshots/failure_demo/TC-FH-01_FAIL.png",
+    "duration": 1.47,
+    "expected": "'Swag Labz'",
+    "actual": "'Swag Labs'"
+  },
+  {
+    "test_id": "TC-FH-02",
+    "title": "Missing element -> exception handled -> FAIL + screenshot",
+    "category": "Failure Handling (demo)",
+    "browser": "chrome",
+    "status": "FAIL",
+    "checks": [],
+    "message": "Timed out waiting for element/condition.  ",
+    "screenshot": "screenshots/failure_demo/TC-FH-02_FAIL.png",
+    "duration": 4.63,
+    "expected": "",
+    "actual": ""
+  },
+  {
+    "test_id": "TC-FH-03",
+    "title": "Prerequisite fails (locked-out user) -> BLOCKED",
+    "category": "Failure Handling (demo)",
+    "browser": "chrome",
+    "status": "BLOCKED",
+    "checks": [],
+    "message": "Prerequisite failed: login as locked_out_user. ",
+    "screenshot": "screenshots/failure_demo/TC-FH-03_BLOCKED.png",
+    "duration": 1.68,
+    "expected": "",
+    "actual": ""
+  },
+  {
+    "test_id": "TC-FH-04",
+    "title": "Healthy control test -> PASS",
+    "category": "Failure Handling (demo)",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "page title",
+        "expected": "'Swag Labs'",
+        "actual": "'Swag Labs'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/failure_demo/TC-FH-04_PASS.png",
+    "duration": 1.44,
+    "expected": "'Swag Labs'",
+    "actual": "'Swag Labs'"
+  }
+]

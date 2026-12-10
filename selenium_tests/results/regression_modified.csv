@@ -1,0 +1,7 @@
+test_id,category,title,browser,expected,actual,status,message,screenshot,seconds
+TC-REG-01,Regression,Login reaches the inventory page,chrome,'https://www.saucedemo.com/inventory.html','https://www.saucedemo.com/inventory.html',PASS,,screenshots/regression_modified/TC-REG-01_PASS.png,1.68
+TC-REG-02,Regression,Product catalogue shows 6 distinct product images,chrome,6 | 6,6 | 1,FAIL,[distinct images] expected 6 but got 1.,screenshots/regression_modified/TC-REG-02_FAIL.png,1.77
+TC-REG-03,Regression,Sort by price low to high,chrome,"[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]","[29.99, 9.99, 15.99, 49.99, 7.99, 15.99]",FAIL,"[ascending prices] expected [7.99, 9.99, 15.99, 15.99, 29.99, 49.99] but got [29.99, 9.99, 15.99, 49.99, 7.99, 15.99].",screenshots/regression_modified/TC-REG-03_FAIL.png,1.81
+TC-REG-04,Regression,Add 3 products to cart updates badge and cart,chrome,3 | 3,2 | 2,FAIL,[badge] expected 3 but got 2. [items in cart] expected 3 but got 2.,screenshots/regression_modified/TC-REG-04_FAIL.png,1.9
+TC-REG-05,Regression,Remove a product from the inventory page,chrome,1,2,FAIL,[badge after removing one] expected 1 but got 2.,screenshots/regression_modified/TC-REG-05_FAIL.png,1.83
+TC-REG-06,Regression,Checkout form accepts valid data and reaches overview,chrome,,,FAIL,Timed out waiting for element/condition.,screenshots/regression_modified/TC-REG-06_FAIL.png,14.13

@@ -1,0 +1,8 @@
+case_id,first_name,last_name,postal_code,expected,description
+C01,Shiraz,Kamran,44000,success,All fields valid
+C02,A,B,1,success,Minimum length (1 char) values
+C03,,Kamran,44000,Error: First Name is required,Missing first name
+C04,Shiraz,,44000,Error: Last Name is required,Missing last name
+C05,Shiraz,Kamran,,Error: Postal Code is required,Missing postal code
+C06,,,,Error: First Name is required,All fields empty
+C07,Ali-Raza,O'Neil,SW1A 1AA,success,Special characters / alphanumeric zip

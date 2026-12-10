@@ -1,0 +1,244 @@
+[
+  {
+    "test_id": "TC-UI-02",
+    "title": "Page title and URL are correct",
+    "category": "UI Testing",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "page title",
+        "expected": "'Swag Labs'",
+        "actual": "'Swag Labs'",
+        "ok": true
+      },
+      {
+        "description": "page URL",
+        "expected": "'https://www.saucedemo.com/'",
+        "actual": "'https://www.saucedemo.com/'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-UI-02_PASS.png",
+    "duration": 3.14,
+    "expected": "'Swag Labs' | 'https://www.saucedemo.com/'",
+    "actual": "'Swag Labs' | 'https://www.saucedemo.com/'"
+  },
+  {
+    "test_id": "TC-UI-03",
+    "title": "Login page UI elements are visible",
+    "category": "UI Testing",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "logo text",
+        "expected": "'Swag Labs'",
+        "actual": "'Swag Labs'",
+        "ok": true
+      },
+      {
+        "description": "username field displayed",
+        "expected": "True",
+        "actual": "True",
+        "ok": true
+      },
+      {
+        "description": "password field displayed",
+        "expected": "True",
+        "actual": "True",
+        "ok": true
+      },
+      {
+        "description": "login button displayed",
+        "expected": "True",
+        "actual": "True",
+        "ok": true
+      },
+      {
+        "description": "username placeholder",
+        "expected": "'Username'",
+        "actual": "'Username'",
+        "ok": true
+      },
+      {
+        "description": "password placeholder",
+        "expected": "'Password'",
+        "actual": "'Password'",
+        "ok": true
+      },
+      {
+        "description": "password is masked",
+        "expected": "'password'",
+        "actual": "'password'",
+        "ok": true
+      },
+      {
+        "description": "login button label",
+        "expected": "'Login'",
+        "actual": "'Login'",
+        "ok": true
+      },
+      {
+        "description": "credentials hint box displayed",
+        "expected": "True",
+        "actual": "True",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-UI-03_PASS.png",
+    "duration": 1.61,
+    "expected": "'Swag Labs' | True | True | True | 'Username' | 'Password' | 'password' | 'Login' | True",
+    "actual": "'Swag Labs' | True | True | True | 'Username' | 'Password' | 'password' | 'Login' | True"
+  },
+  {
+    "test_id": "TC-FUN-01",
+    "title": "User login with valid credentials",
+    "category": "Functional Testing",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "redirected to inventory",
+        "expected": "'https://www.saucedemo.com/inventory.html'",
+        "actual": "'https://www.saucedemo.com/inventory.html'",
+        "ok": true
+      },
+      {
+        "description": "page heading",
+        "expected": "'Products'",
+        "actual": "'Products'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-FUN-01_PASS.png",
+    "duration": 1.71,
+    "expected": "'https://www.saucedemo.com/inventory.html' | 'Products'",
+    "actual": "'https://www.saucedemo.com/inventory.html' | 'Products'"
+  },
+  {
+    "test_id": "TC-FUN-03",
+    "title": "Add a product to the cart",
+    "category": "Functional Testing",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "cart empty at start",
+        "expected": "0",
+        "actual": "0",
+        "ok": true
+      },
+      {
+        "description": "cart badge after adding",
+        "expected": "1",
+        "actual": "1",
+        "ok": true
+      },
+      {
+        "description": "button turned into Remove",
+        "expected": "1",
+        "actual": "1",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-FUN-03_PASS.png",
+    "duration": 1.78,
+    "expected": "0 | 1 | 1",
+    "actual": "0 | 1 | 1"
+  },
+  {
+    "test_id": "TC-PN-02",
+    "title": "Negative: valid user, wrong password",
+    "category": "Positive/Negative",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "error message",
+        "expected": "'Epic sadface: Username and password do not match any user in this service'",
+        "actual": "'Epic sadface: Username and password do not match any user in this service'",
+        "ok": true
+      },
+      {
+        "description": "still on login page (not logged in)",
+        "expected": "True",
+        "actual": "True",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-PN-02_PASS.png",
+    "duration": 1.7,
+    "expected": "'Epic sadface: Username and password do not match any user in this service' | True",
+    "actual": "'Epic sadface: Username and password do not match any user in this service' | True"
+  },
+  {
+    "test_id": "TC-NAV-05",
+    "title": "Browser back, forward and refresh",
+    "category": "Navigation",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "after back",
+        "expected": "'https://www.saucedemo.com/inventory.html'",
+        "actual": "'https://www.saucedemo.com/inventory.html'",
+        "ok": true
+      },
+      {
+        "description": "after forward",
+        "expected": "'https://www.saucedemo.com/cart.html'",
+        "actual": "'https://www.saucedemo.com/cart.html'",
+        "ok": true
+      },
+      {
+        "description": "after refresh (same page)",
+        "expected": "'https://www.saucedemo.com/cart.html'",
+        "actual": "'https://www.saucedemo.com/cart.html'",
+        "ok": true
+      },
+      {
+        "description": "heading after refresh",
+        "expected": "'Your Cart'",
+        "actual": "'Your Cart'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-NAV-05_PASS.png",
+    "duration": 2.22,
+    "expected": "'https://www.saucedemo.com/inventory.html' | 'https://www.saucedemo.com/cart.html' | 'https://www.saucedemo.com/cart.html' | 'Your Cart'",
+    "actual": "'https://www.saucedemo.com/inventory.html' | 'https://www.saucedemo.com/cart.html' | 'https://www.saucedemo.com/cart.html' | 'Your Cart'"
+  },
+  {
+    "test_id": "TC-INT-02",
+    "title": "Product Selection <-> Cart: name and price transfer",
+    "category": "Integration",
+    "browser": "chrome",
+    "status": "PASS",
+    "checks": [
+      {
+        "description": "cart item name",
+        "expected": "'Sauce Labs Bike Light'",
+        "actual": "'Sauce Labs Bike Light'",
+        "ok": true
+      },
+      {
+        "description": "cart item price",
+        "expected": "'$9.99'",
+        "actual": "'$9.99'",
+        "ok": true
+      }
+    ],
+    "message": "",
+    "screenshot": "screenshots/cross_chrome/TC-INT-02_PASS.png",
+    "duration": 2.1,
+    "expected": "'Sauce Labs Bike Light' | '$9.99'",
+    "actual": "'Sauce Labs Bike Light' | '$9.99'"
+  }
+]

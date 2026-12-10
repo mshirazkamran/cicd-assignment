@@ -1,0 +1,43 @@
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+[PASS   ] TC-UI-02   Page title and URL are correct  (3.14s, chrome)
+[PASS   ] TC-UI-03   Login page UI elements are visible  (1.61s, chrome)
+[PASS   ] TC-FUN-01  User login with valid credentials  (1.71s, chrome)
+[PASS   ] TC-FUN-03  Add a product to the cart  (1.78s, chrome)
+[PASS   ] TC-PN-02   Negative: valid user, wrong password  (1.7s, chrome)
+[PASS   ] TC-NAV-05  Browser back, forward and refresh  (2.22s, chrome)
+[PASS   ] TC-INT-02  Product Selection <-> Cart: name and price transfer  (2.1s, chrome)
+
+==== cross_chrome SUMMARY: total=7 PASS=7 FAIL=0 BLOCKED=0 (2026-12-09 19:18:47) ====
+[PASS   ] TC-UI-02   Page title and URL are correct  (5.03s, firefox)
+[PASS   ] TC-UI-03   Login page UI elements are visible  (5.02s, firefox)
+[PASS   ] TC-FUN-01  User login with valid credentials  (5.39s, firefox)
+[PASS   ] TC-FUN-03  Add a product to the cart  (5.71s, firefox)
+[PASS   ] TC-PN-02   Negative: valid user, wrong password  (5.17s, firefox)
+[PASS   ] TC-NAV-05  Browser back, forward and refresh  (6.27s, firefox)
+[PASS   ] TC-INT-02  Product Selection <-> Cart: name and price transfer  (5.49s, firefox)
+
+==== cross_firefox SUMMARY: total=7 PASS=7 FAIL=0 BLOCKED=0 (2026-12-09 19:19:25) ====
+
+=== CROSS-BROWSER COMPARISON ===
+ID         Chrome    Firefox   Same?
+TC-UI-02   PASS      PASS      yes
+TC-UI-03   PASS      PASS      yes
+TC-FUN-01  PASS      PASS      yes
+TC-FUN-03  PASS      PASS      yes
+TC-PN-02   PASS      PASS      yes
+TC-NAV-05  PASS      PASS      yes
+TC-INT-02  PASS      PASS      yes
